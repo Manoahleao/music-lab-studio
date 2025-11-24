@@ -1,0 +1,18 @@
+
+ -Regulagem de {
+velocidade
+tom
+}
+- metronomo
+- botão de play/pause
+- salvar projetos
+- salvar gravações em uma biblioteca
+- puxar gravações da biblioteca
+- separar seções da música
+- visualizar progressão com MIDI
+- perfil editavel
+- rascunhos
+- lixeira
+
+REQUISITOS NÃO FUNCIONAIS: 
+- o z
